@@ -75,7 +75,7 @@ The Response object contains the main payload when a TRAPI query endpoint interp
 | logs | Array\[[LogEntry](#logentry-)\] | **Minimum items: 1.** A list of LogEntry items, containing errors, warnings, debugging information, etc. List items MUST be in chronological order with earliest first. |
 | workflow | [workflow](#workflow-) | List of workflow steps that were executed. |
 | schema_version | `string` | **REQUIRED**. Version label of the TRAPI schema used in this document |
-| biolink_version | `string` | Version label of the Biolink model used in this document. This SHOULD be provided and should match what the tool producing this response is using at the time. |
+| biolink_version | `string` | Version label of the Biolink model used in this document. This SHOULD be provided and SHOULD match the version used by the tool in producing this response. |
 | data_release_versions | Map\[`string`, `string`\] | **Minimum properties: 1.** Versions of data sources used in this document. |
 
 #### Message [↗](https://github.com/NCATSTranslator/ReasonerAPI/blob/require-versions/TranslatorReasonerAPI.yaml#L527:L570)
