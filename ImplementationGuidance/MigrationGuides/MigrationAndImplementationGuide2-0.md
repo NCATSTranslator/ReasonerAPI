@@ -442,8 +442,12 @@ For many array and object properties, `minItems`/`minProperties` was set to 1. T
 
 It was previously required, but never used and its empty arrays bloated responses. Additional undefined properties are still allowed in `AuxiliaryGraph` objects.
 
+## 9. Properties changed to required:
 
-### 9. Properties changed to not-required:
+These properties where made required:
+    - `Response.schema_version`: In order to track response versions for backward-compatibility
+
+### 10. Properties changed to not-required:
 
 These properties were changed to not required:
 * `Nodes.attributes`
@@ -453,11 +457,11 @@ These properties were changed to not required:
 * `Result.analyses`: same reason as above
 
 
-### 10. Analysis is technically allowed to have edge + path bindings
+### 11. Analysis is technically allowed to have edge + path bindings
 
 Analysis allows edge_bindings and path_bindings to be present together (for experimental use only, small change introduced when simplifying schema classes).
 
-### 11. MetaEdges can now advertise KL/AT and sources
+### 12. MetaEdges can now advertise KL/AT and sources
 
 Three properties were added to `MetaEdge`:
 * `knowledge_levels`: Should contain all relevant knowledge_level values that the meta edge covers
@@ -467,7 +471,7 @@ Three properties were added to `MetaEdge`:
 
 These properties allow a service to advertise filterable values for the new `QEdge` KL/AT and source filtering.
 
-### 12. Response now has a `data_release_versions` field
+### 13. Response now has a `data_release_versions` field
 
 `Response.data_release_versions` is an optional field which allows APIs to propagate the data versions that their knowledge is sourced from.
 It is an object, where keys are the names of the data sources and values are the versions.
