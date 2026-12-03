@@ -520,6 +520,8 @@ components:
       additionalProperties: true
       required:
         - message
+        - schema_version
+        - biolink_version
     Message:
       description: >-
         The message object holds the main content of a Query or a Response in
