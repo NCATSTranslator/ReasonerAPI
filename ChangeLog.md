@@ -1,8 +1,8 @@
 # Change Log  2.0.0-beta2 (2026-09-10) -> 2.0.0-beta3
 
-- Clarify EdgeBinding description ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/577/changes))
-- Add servers.x-maturity and clarify use of info.x- fields ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/579/changes))
-- Require schema_version field, clarify use of biolink_version ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/580/changes))
+- Clarify `EdgeBinding` description ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/577/changes))
+- Add `servers.x-maturity` and clarify use of `info.x-` fields ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/579/changes))
+- Require `schema_version` field, clarify use of `biolink_version` ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/580/changes))
 
 Documentation/Git action updates:
 - Update migration guide: [`data_release_versions`](https://github.com/NCATSTranslator/ReasonerAPI/pull/578/changes), add ["Properties changed to required" section](https://github.com/NCATSTranslator/ReasonerAPI/pull/582/changes)
