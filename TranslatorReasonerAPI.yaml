@@ -509,7 +509,7 @@ components:
           examples:
             - 4.4.0
           description: >-
-            Version label of the Biolink model used in this document. 
+            Version label of the Biolink model used in this document.
             This SHOULD be provided and should match what the tool producing
             this response is using at the time.
         data_release_versions:
