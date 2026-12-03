@@ -442,10 +442,10 @@ For many array and object properties, `minItems`/`minProperties` was set to 1. T
 
 It was previously required, but never used and its empty arrays bloated responses. Additional undefined properties are still allowed in `AuxiliaryGraph` objects.
 
-## 9. Properties changed to required:
+### 9. Properties changed to required:
 
-These properties where made required:
-    - `Response.schema_version`: In order to track response versions for backward-compatibility
+These properties were made required:
+* `Response.schema_version`: In order to track response versions for backwards-compatibility
 
 ### 10. Properties changed to not-required:
 
