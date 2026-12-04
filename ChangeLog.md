@@ -1,10 +1,20 @@
+# Change Log  2.0.0-beta2 (2026-09-10) -> 2.0.0-beta3
+
+- Clarify `EdgeBinding` description ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/577/changes))
+- Add `servers.x-maturity` and clarify use of `info.x-` fields ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/579/changes))
+- Require `schema_version` field, clarify use of `biolink_version` ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/580/changes))
+
+Documentation/Git action updates:
+- Update migration guide: [`data_release_versions`](https://github.com/NCATSTranslator/ReasonerAPI/pull/578/changes), add ["Properties changed to required" section](https://github.com/NCATSTranslator/ReasonerAPI/pull/582/changes)
+
+
 # Change Log  2.0.0-beta (2026-04-02) -> 2.0.0-beta2 (2026-09-10)
 
 - Make `AttributeConstraint.name` optional ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/563/changes))
 - Update yaml descriptions to match 2.0.0 changes and clarify desired behavior. ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/565/changes))
 - Added `Response.data_release_versions` ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/569/changes))
 - Renamed `PathConstraint.intermediate_categories` to `PathConstraint.required_intermediate_categories` ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/570/changes))
-- Added `MetaEdge.knowledge_levels`, `MetaEdge.agent_types`, `MetaEdge.sources` to MetaKnowledgeGraph [PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/574)
+- Added `MetaEdge.knowledge_levels`, `MetaEdge.agent_types`, `MetaEdge.sources` to MetaKnowledgeGraph ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/574), plus [migration guide update/formatting fixes](https://github.com/NCATSTranslator/ReasonerAPI/pull/575/changes))
 
 Documentation/Git action updates:
 - Adjust spec docs to reflect making `AttributeConstraint.name` optional ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/564/changes))
