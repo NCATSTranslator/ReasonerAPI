@@ -1,4 +1,4 @@
-# Change Log  2.0.0-beta2 (2026-09-10) -> 2.0.0-beta3
+# Change Log  2.0.0-beta2 (2026-09-10) -> 2.0.0-beta3 (2026-12-04)
 
 - Clarify `EdgeBinding` description ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/577/changes))
 - Add `servers.x-maturity` and clarify use of `info.x-` fields ([PR](https://github.com/NCATSTranslator/ReasonerAPI/pull/579/changes))
